@@ -1,0 +1,53 @@
+name: petcare_manager
+description: "PetCare Manager - Aplicación moderna para la gestión de mascotas"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # HTTP Client
+  dio: ^5.7.0
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Local Storage
+  shared_preferences: ^2.3.5
+
+  # Animations
+  lottie: ^3.3.1
+
+  # Typography
+  google_fonts: ^6.2.1
+
+  # Image Caching
+  cached_network_image: ^3.4.1
+
+  # Shimmer Loading Effect
+  shimmer: ^3.0.0
+
+  # Date Formatting
+  intl: ^0.19.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# Workaround: objective_c native hooks fail when Windows path has spaces.
+# Pin to older versions that don't require objective_c.
+dependency_overrides:
+  path_provider_foundation: 2.4.0
+
+flutter:
+  uses-material-design: true

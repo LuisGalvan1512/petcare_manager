@@ -1,0 +1,91 @@
+# ==============================================================================
+# PetCare Manager - Gitignore Config
+# Optimized for Flutter cross-platform development (Android, iOS, Web, Windows)
+# ==============================================================================
+
+# Miscellaneous / OS-specific
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+Thumbs.db
+desktop.ini
+
+# IntelliJ IDEA & Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+local.properties
+.navigation/
+captures/
+*.apk
+*.ap_
+*.dex
+.cxx/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.json
+!google-services.json # If firebase configuration is meant to be committed, otherwise ignore it
+/android/key.properties
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+
+# Flutter / Dart / Pub packages
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication and Obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio debug/profile/release configurations
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# iOS / macOS build files
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/podhelper.tmp
+**/ios/Flash/
+**/ios/DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+
+# Windows desktop build files
+**/windows/flutter/ephemeral/
+**/windows/flutter/generated_plugins.cmake
+/windows/CMakeLists.txt.user
